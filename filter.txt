@@ -1,0 +1,13 @@
+! Title: AdGuard Custom Filter - auth.chinpress.net
+! Description: Custom blocklist for auth.chinpress.net domain
+! Homepage: https://github.com/0xFar5eer/AdGuardCustomFilter
+! Issues: https://github.com/0xFar5eer/AdGuardCustomFilter/issues
+! License: MIT
+! Version: 1.0.0
+! Last modified: 2026-03-26T13:38:50Z
+! Expires: 1 day (update frequency)
+! Total entries: 2
+!
+! === Blocked Domains ===
+||auth.chinpress.net^
+||*.auth.chinpress.net^
